@@ -21,14 +21,14 @@
         "groups": [
           {
             "group": "🦁 Lion Police Roleplay - Guide",
-						"pages": ["index", "civilian", "discord", "branding"]
+            "pages": ["index", "civilian", "civilian-system", "discord", "branding"]
           }
         ]
       }
     ],
     "global": {
       "anchors": [
-		{
+        {
           "anchor": "Trello",
           "href": "https://trello.lionsproject.eu/",
           "icon": "trello"
