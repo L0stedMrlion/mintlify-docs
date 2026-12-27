@@ -25,9 +25,13 @@
               "welcome",
               "getting-started",
               "connect",
-              "faq",
+              "index",
+              "classic-rp-vs-lionpd",
               "civilian",
-              "index"
+              "civilian-system",
+              "faq",
+              "discord",
+              "branding"
             ]
           }
         ]
