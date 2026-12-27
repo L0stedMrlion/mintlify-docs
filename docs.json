@@ -23,18 +23,23 @@
             "group": "🚀 Začínáme",
             "pages": [
               "welcome",
-              "index",
-              "classic-rp-vs-lionpd",
               "getting-started",
               "connect",
               "faq"
             ]
           },
           {
-            "group": "🦁 Lion Police Roleplay",
+            "group": "📚 Pravidla a systémy",
             "pages": [
+              "index",
+              "classic-rp-vs-lionpd",
               "civilian",
-              "civilian-system",
+              "civilian-system"
+            ]
+          },
+          {
+            "group": "🦁 O projektu",
+            "pages": [
               "discord",
               "branding"
             ]
