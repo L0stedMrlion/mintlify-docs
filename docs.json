@@ -17,21 +17,16 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Guide",
+        "tab": "Průvodce",
         "groups": [
           {
-            "group": "🚀 Začínáme",
+            "group": "🦁 Lion Police Roleplay",
             "pages": [
               "welcome",
               "getting-started",
               "connect",
               "faq",
-              "classic-rp-vs-lionpd"
-            ]
-          },
-          {
-            "group": "🦁 Lion Police Roleplay - Guide",
-            "pages": [
+              "classic-rp-vs-lionpd",
               "index",
               "civilian",
               "civilian-system",
