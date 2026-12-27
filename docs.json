@@ -20,8 +20,24 @@
         "tab": "Guide",
         "groups": [
           {
+            "group": "🚀 Začínáme",
+            "pages": [
+              "welcome",
+              "getting-started",
+              "connect",
+              "faq",
+              "classic-rp-vs-lionpd"
+            ]
+          },
+          {
             "group": "🦁 Lion Police Roleplay - Guide",
-            "pages": ["index", "civilian", "civilian-system", "discord", "branding"]
+            "pages": [
+              "index",
+              "civilian",
+              "civilian-system",
+              "discord",
+              "branding"
+            ]
           }
         ]
       }
