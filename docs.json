@@ -23,6 +23,7 @@
             "group": "🚀 Začínáme",
             "pages": [
               "index",
+              "getting-started",
               "connect",
               "faq"
             ]
