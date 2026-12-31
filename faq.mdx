@@ -34,7 +34,7 @@ Ve hře použijte příkaz `/report`, kterým kontaktujete Admin Team. Případn
 
 Přehled dostupných příkazů a jejich funkcí.
 
-### Základní a uživatelské příkazy
+### Základní příkazy
 
 | Příkaz | Popis |
 | --- | --- |
@@ -62,9 +62,9 @@ Přehled dostupných příkazů a jejich funkcí.
 | `/tutorial` | Spustí tutoriál, který představí projekt |
 | `/suicide` | Otevře možnost ukončit život postavy pomocí pistole |
 
-### Tísňová volání
+### Calls
 
-Následující příkazy odešlou oznámení příslušné složce na vaši lokaci. Varianta s předponou `a` odešle oznámení anonymně.
+Následující příkazy odešlou oznámení příslušné složce na vaši lokaci.
 
 | Příkaz | Popis |
 | --- | --- |
@@ -78,17 +78,17 @@ Následující příkazy odešlou oznámení příslušné složce na vaši loka
 | `/a911all` | Anonymně zavolá PD, EMS i Fire Department na vaši lokaci |
 
 <Note>
-  Příkazy `/a911`, `/a911ems`, `/a911fd` a `/a911all` odesílají tísňové volání anonymně. U ostatních tísňových volání se příjemcům zobrazí vaše jméno.
+  Příkazy `/a911`, `/a911ems`, `/a911fd` a `/a911all` odesílají tísňové volání anonymně. U ostatních tísňových volání se příjemcům zobrazí Vaše IC jméno.
 </Note>
 
 ### Civilní příkazy
 
-Příkazy určené civilistům pro komunikaci a správu civilních funkcí
+Příkazy určené civilistům (některé funkce jsou omezeny pro vyšší civgroup)
 
 | Příkaz | Popis |
 | --- | --- |
-| `/civchattoggle` | Zapne nebo vypne civilní chat |
 | `/civchat`, `/civo` | Odešle zprávu do civilního chatu |
+| `/civchattoggle` | Zapne nebo vypne civilní chat |
 | `/civilianstats` | Zobrazí vaše statistiky postupu v heistech |
 | `/civpedmenu` | Otevře menu pro změnu vašeho PEDa |
 | `/civblips` | Zobrazí nebo skryje blipy civilistů |
@@ -102,6 +102,7 @@ Příkazy pro nahrávání a správu záznamů v Rockstar Editoru
 
 | Příkaz | Popis |
 | --- | --- |
+| `/editor` | Otevře R* Editor v menu, kde můžete dělat níže uvedené akce bez příkazů |
 | `/record` | Spustí nahrávání pomocí Rockstar Editoru |
 | `/delclip` | Smaže poslední pořízený záznam |
 | `/saveclip` | Uloží poslední pořízený záznam |
@@ -109,7 +110,7 @@ Příkazy pro nahrávání a správu záznamů v Rockstar Editoru
 
 ### Státní složky
 
-Příkazy určené členům státních složek pro práci s dispatchem a službou
+Příkazy určené členům státních složek PD, EMS a FD
 
 | Příkaz | Popis |
 | --- | --- |
@@ -126,12 +127,6 @@ Příkazy určené členům státních složek pro práci s dispatchem a službo
 
 | `/policean`, `/pa` | Otevře menu policejních oznámení pro vyhlášení perimetru a výzev |
 | `/flights` | Slouží k evidenci letů Air Support Division |
-
-### Další příkazy
-
-| Příkaz | Popis |
-| --- | --- |
-| `/stats` | Otevře menu s přehledem vaší staminy |
 
 ### Hlášení pro PD a státní složky
 
@@ -152,7 +147,8 @@ Příkazy určené členům státních složek pro práci s dispatchem a službo
 | `/stav` | Připne zprávu (stav) k vaší postavě |
 | `/door` | Otevře dveře podle jejich ID (`1` až `6`) |
 | `/carlock` | Zamkne nebo odemkne vaše osobní vozidlo |
-| `/cruise` | Zapne tempomat |
+| `/cruise` | Zapne/vypne tempomat |
+| `/stats` | Otevře menu s přehledem vaší staminy |
 
 ---
 
