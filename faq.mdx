@@ -38,19 +38,19 @@ Přehled dostupných příkazů a jejich funkcí. Příkazy zadávejte do herní
 
 | Příkaz | Popis |
 | --- | --- |
-| `/me` | Popisuje, co vaše postava právě dělá. |
-| `/do` | Popisuje okolí nebo stav či průběh aktuální situace. |
-| `/report` | Otevře report systém pro kontaktování Admin Teamu. |
-| `/emotemenu` | Otevře nabídku animací a emotů. |
-| `/hud` | Otevře menu pro úpravu HUDu. |
-| `/togglehud` | Zapne nebo vypne viditelnost HUDu. |
-| `/rag` | Přepne postavu do ragdollu. |
-| `/carry` | Vezme nejbližšího hráče do náruče. |
-| `/postal` | Nastaví trasu na zadaný postal. |
-| `/multijob` | Otevře menu pro změnu zaměstnání. |
-| `/shuff` | Rychle přesedne mezi místem řidiče a spolujezdce. |
-| `/uisettings` | Otevře nastavení motivu uživatelského rozhraní. |
-| `/fixtextures` | Experimentální funkce pro opravu chybně načtených textur. |
+| `/me` | Popisuje, co vaše postava právě dělá |
+| `/do` | Popisuje okolí nebo stav či průběh aktuální situace |
+| `/report` | Otevře report systém pro kontaktování Admin Teamu |
+| `/emotemenu` | Otevře nabídku animací a emotů |
+| `/hud` | Otevře menu pro úpravu HUDu |
+| `/togglehud` | Zapne nebo vypne viditelnost HUDu |
+| `/rag` | Přepne postavu do ragdollu |
+| `/carry` | Vezme nejbližšího hráče do náruče |
+| `/postal` | Nastaví trasu na zadaný postal |
+| `/multijob` | Otevře menu pro změnu zaměstnání |
+| `/shuff` | Rychle přesedne mezi místem řidiče a spolujezdce |
+| `/uisettings` | Otevře nastavení motivu uživatelského rozhraní |
+| `/fixtextures` | Experimentální funkce pro opravu chybně načtených textur |
 
 ### Tísňová volání
 
@@ -58,35 +58,59 @@ Následující příkazy odešlou oznámení příslušné složce na vaši loka
 
 | Příkaz | Popis |
 | --- | --- |
-| `/911` | Zavolá PD na vaši lokaci. |
-| `/a911` | Anonymně zavolá PD na vaši lokaci. |
-| `/911ems` | Zavolá EMS na vaši lokaci. |
-| `/a911ems` | Anonymně zavolá EMS na vaši lokaci. |
-| `/911fd` | Zavolá Fire Department na vaši lokaci. |
-| `/a911fd` | Anonymně zavolá Fire Department na vaši lokaci. |
-| `/911all` | Zavolá PD, EMS i Fire Department na vaši lokaci. |
-| `/a911all` | Anonymně zavolá PD, EMS i Fire Department na vaši lokaci. |
+| `/911` | Zavolá PD na vaši lokaci |
+| `/a911` | Anonymně zavolá PD na vaši lokaci |
+| `/911ems` | Zavolá EMS na vaši lokaci |
+| `/a911ems` | Anonymně zavolá EMS na vaši lokaci |
+| `/911fd` | Zavolá Fire Department na vaši lokaci |
+| `/a911fd` | Anonymně zavolá Fire Department na vaši lokaci |
+| `/911all` | Zavolá PD, EMS i Fire Department na vaši lokaci |
+| `/a911all` | Anonymně zavolá PD, EMS i Fire Department na vaši lokaci |
+
+### Státní složky
+
+Příkazy určené členům státních složek pro práci s dispatchem a službou
+
+| Příkaz | Popis |
+| --- | --- |
+| `/dispatchlarge` | Otevře nebo zavře velký dispatch |
+| `/dispatchsmall` | Otevře nebo zavře malý dispatch |
+| `/movemode` | Zapne nebo vypne možnost pohybovat s dispatchem |
+| `/duty` | Zapne nebo vypne aktuální službu |
+| `/panic` | Odešle panic button |
+| `/panicb` | Odešle panic button v souvislosti s nehodou |
+| `/loc` | Zobrazí vaši lokaci v dispatchi |
+
+### Další příkazy
+
+| Příkaz | Popis |
+| --- | --- |
+| `/stats` | Otevře menu s přehledem vaší staminy |
+
+<Note>
+  Příkazy `/a911`, `/a911ems`, `/a911fd` a `/a911all` odesílají tísňové volání anonymně. U ostatních tísňových volání se příjemcům zobrazí vaše jméno.
+</Note>
 
 ### Hlášení pro PD a státní složky
 
 | Příkaz | Popis |
 | --- | --- |
-| `/unos` | Odešle PD hlášení o únosu. |
-| `/speeding` | Odešle PD hlášení o překročení rychlosti. |
-| `/reckless` | Odešle PD hlášení o bezohledné jízdě. |
-| `/cpzcall` | Přivolá asistenci PD k CPZ. |
-| `/crash` | Odešle hlášení o autonehodě vašeho vozidla složkám EMS, FD a PD. |
+| `/unos` | Odešle PD hlášení o únosu |
+| `/speeding` | Odešle PD hlášení o překročení rychlosti |
+| `/reckless` | Odešle PD hlášení o bezohledné jízdě |
+| `/cpzcall` | Přivolá asistenci PD k CPZ |
+| `/crash` | Odešle hlášení o autonehodě vašeho vozidla složkám EMS, FD a PD |
 
 ### Další užitečné příkazy
 
 | Příkaz | Popis |
 | --- | --- |
-| `/bill` | Otevře menu pro vystavení faktury nebo pokuty hráči. |
-| `/deletezde` | Otevře menu pro smazání vašeho `/zde`. |
-| `/stav` | Připne zprávu (stav) k vaší postavě. |
-| `/door` | Otevře dveře podle jejich ID (`1` až `6`). |
-| `/carlock` | Zamkne nebo odemkne vaše osobní vozidlo. |
-| `/cruise` | Zapne tempomat. |
+| `/bill` | Otevře menu pro vystavení faktury nebo pokuty hráči |
+| `/deletezde` | Otevře menu pro smazání vašeho `/zde` |
+| `/stav` | Připne zprávu (stav) k vaší postavě |
+| `/door` | Otevře dveře podle jejich ID (`1` až `6`) |
+| `/carlock` | Zamkne nebo odemkne vaše osobní vozidlo |
+| `/cruise` | Zapne tempomat |
 
 <Note>
   Dostupnost některých příkazů se může odvíjet od vašeho zaměstnání, oprávnění nebo aktuální situace ve hře. Experimentální příkaz `/fixtextures` nemusí fungovat ve všech případech.
