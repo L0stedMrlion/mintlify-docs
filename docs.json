@@ -61,6 +61,11 @@
           "anchor": "Duty Times",
           "href": "https://duty.lionsproject.eu/",
           "icon": "clock"
+        },
+        {
+          "anchor": "TikTok",
+          "href": "https://www.tiktok.com/@lionpolicerp",
+          "icon": "tiktok"
         }
       ]
     }
