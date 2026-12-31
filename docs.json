@@ -22,7 +22,7 @@
           {
             "group": "🚀 Začínáme",
             "pages": [
-              "getting-started",
+              "index",
               "connect",
               "faq"
             ]
@@ -30,7 +30,7 @@
           {
             "group": "📚 Pravidla a systémy",
             "pages": [
-              "index",
+              "rules",
               "civilian",
               "discord",
               "civilian-system"
