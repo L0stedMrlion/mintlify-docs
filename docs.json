@@ -9,7 +9,7 @@
   "favicon": "public/logo.png",
   "backgroundImage": "https://img.freepik.com/free-vector/dark-hexagonal-background-with-yellow-gradients_79603-1457.jpg",
   "metadata": {
-    "og:title": "Lion Police Roleplay - Oficiální Pravidla",
+    "og:title": "Lion Police Roleplay - Oficiální Guide",
     "og:description": "Vstupte do světa Lion Police Roleplay. Kompletní přehled pravidel, informací o LSPD a civilním životě na našem serveru.",
     "og:image": "https://i.imgur.com/8Q9S8Xj.png",
     "twitter:card": "summary_large_image"
@@ -17,7 +17,7 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Průvodce",
+        "tab": "Guide",
         "groups": [
           {
             "group": "🚀 Začínáme",
